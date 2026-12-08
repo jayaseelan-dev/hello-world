@@ -1,1 +1,1 @@
-No content
+Test file for validating upload restriction.
